@@ -5,7 +5,7 @@ against libc.
 
 ```bash
 cd cpp-semantic-search
-curl -sL https://github.com/olafurjohannsson/kjarni/releases/latest/download/kjarni-x86_64-linux.tar.gz | tar xz
+curl -sL https://github.com/kjarni-ai/kjarni/releases/latest/download/kjarni-x86_64-linux.tar.gz | tar xz
 g++ -std=c++23 search.cpp -I. -L. -lkjarni_ffi -Wl,-rpath,'$ORIGIN' -o search && ./search
 ```
 
@@ -20,6 +20,6 @@ query: "I need to change my login credentials"
 
 `kjarni.hpp` needs C++23 (GCC 14 or Clang 18 and newer) for `std::expected` and `std::print`. `kjarni.h` is a plain C API that works from
 C++11. Archives for macOS, Linux arm64 and Windows are on the
-[releases page](https://github.com/olafurjohannsson/kjarni/releases).
+[releases page](https://github.com/kjarni-ai/kjarni/releases).
 
 **Write-up:** [Local Semantic Search in C++](https://kjarni.ai/blog/cppinference/)

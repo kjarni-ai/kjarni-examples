@@ -35,7 +35,7 @@ jobs:
       - name: Build and run the C++ example against the latest release
         working-directory: cpp-semantic-search
         run: |
-          curl -sL https://github.com/olafurjohannsson/kjarni/releases/latest/download/kjarni-x86_64-linux.tar.gz | tar xz
+          curl -sL https://github.com/kjarni-ai/kjarni/releases/latest/download/kjarni-x86_64-linux.tar.gz | tar xz
           g++-14 -std=c++23 search.cpp -I. -L. -lkjarni_ffi -Wl,-rpath,'$ORIGIN' -o search
           ./search | tee out.txt
           sed -n 2p out.txt | grep -q 'reset my password'

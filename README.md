@@ -1,6 +1,6 @@
 # Kjarni examples
 
-Runnable examples for [Kjarni](https://github.com/olafurjohannsson/kjarni), a native engine
+Runnable examples for [Kjarni](https://github.com/kjarni-ai/kjarni), a native engine
 that runs transformer models inside your own process: embeddings, search, classification,
 image search and local LLM chat, from C#, C++, Python, Go, Rust and the browser. Everything
 runs on your machine and works offline once a model has downloaded.

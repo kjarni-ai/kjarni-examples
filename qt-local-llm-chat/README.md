@@ -7,7 +7,7 @@ no API key.
 ```bash
 cd qt-local-llm-chat
 mkdir kjarni-lib
-curl -sL https://github.com/olafurjohannsson/kjarni/releases/latest/download/kjarni-x86_64-linux.tar.gz \
+curl -sL https://github.com/kjarni-ai/kjarni/releases/latest/download/kjarni-x86_64-linux.tar.gz \
   | tar xz -C kjarni-lib
 
 cmake -B build -DCMAKE_PREFIX_PATH=$HOME/Qt/6.8.3/gcc_64 -DKJARNI_DIR=$PWD/kjarni-lib

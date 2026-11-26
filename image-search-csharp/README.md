@@ -1,7 +1,7 @@
 # Image search in C#: find photos by description with CLIP, offline
 
 Type "a dog on a beach" and get back the photos of a dog on a beach, from a folder nobody
-has tagged. Runs CLIP inside your .NET process with [Kjarni](https://github.com/olafurjohannsson/kjarni):
+has tagged. Runs CLIP inside your .NET process with [Kjarni](https://github.com/kjarni-ai/kjarni):
 no cloud vision API, no Python, no ONNX export.
 
 ```bash
