@@ -22,5 +22,5 @@ query: "I need to change my login credentials"
 The model is `all-MiniLM-L6-v2` (`minilm-l6-v2`, 88 MB), downloaded on first use. The
 scores are the same as in every other language in this repository.
 
-Package docs: [pkg.go.dev/github.com/olafurjohannsson/kjarni-go](https://pkg.go.dev/github.com/olafurjohannsson/kjarni-go).
+Package docs: [pkg.go.dev/github.com/kjarni-ai/kjarni-go](https://pkg.go.dev/github.com/kjarni-ai/kjarni-go).
 Go 1.22 or newer.
