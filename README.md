@@ -2,17 +2,24 @@
 
 Runnable examples for [Kjarni](https://github.com/kjarni-ai/kjarni), a native engine
 that runs transformer models inside your own process: embeddings, search, classification,
-image search and local LLM chat, from C#, C++, Python, Go, Rust and the browser. Everything
+image search, speech to text and local LLM chat, from C#, C++, Python, Go, Rust and the
+browser. Everything
 runs on your machine and works offline once a model has downloaded.
 
 | Example | What it does | Language |
 |---|---|---|
 | [python-semantic-search](python-semantic-search/) | Match text by meaning, no PyTorch | Python |
 | [python-image-search](python-image-search/) | Search a photo folder by description with CLIP | Python |
+| [python-speech-to-text](python-speech-to-text/) | Transcribe a recording and write subtitles with Whisper | Python |
+| [python-live-transcription](python-live-transcription/) | Live speech to text from the microphone with Kyutai STT | Python |
+| [python-local-llm](python-local-llm/) | Chat with Qwen 2.5 in-process, no Ollama, no API key | Python |
+| [python-document-qa](python-document-qa/) | Ask questions about a folder of documents (RAG), offline | Python |
+| [openai-compatible-server](openai-compatible-server/) | The OpenAI client against local models: chat, embeddings, speech | CLI + Python |
 | [semantic-search-csharp](semantic-search-csharp/) | Match text by meaning with sentence embeddings | C# |
 | [image-search-csharp](image-search-csharp/) | Search a photo folder by description with CLIP | C# |
 | [local-llm-csharp](local-llm-csharp/) | Chat with Llama 3.2 in-process, no Ollama, no API key | C# |
 | [sentiment-analysis-csharp](sentiment-analysis-csharp/) | Sentiment and emotion with transformer models | C# |
+| [csharp-speech-to-text](csharp-speech-to-text/) | Transcribe a recording and write subtitles with Whisper | C# |
 | [cpp-semantic-search](cpp-semantic-search/) | Semantic search without libtorch or ONNX Runtime | C++ |
 | [qt-local-llm-chat](qt-local-llm-chat/) | An offline LLM chat app in Qt 6 / QML | C++ / Qt |
 | [go-semantic-search](go-semantic-search/) | Match text by meaning, no cgo | Go |
@@ -26,7 +33,7 @@ can be compared: every native binding prints identical numbers. Models download 
 use and are cached.
 
 Every example except the Qt app and the browser page is built and run in CI against the
-published packages.
+published packages; the live transcription example runs there on a file, with `--file`.
 
 More at [kjarni.ai](https://kjarni.ai), with a [blog](https://kjarni.ai/blog/) that walks
 through each of these in detail.
