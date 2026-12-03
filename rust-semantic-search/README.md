@@ -22,3 +22,5 @@ The model is `all-MiniLM-L6-v2` (`minilm-l6-v2`, 88 MB), downloaded on first use
 first build compiles the engine and takes a few minutes.
 
 Crate docs: [docs.rs/kjarni](https://docs.rs/kjarni).
+
+**Model:** [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)

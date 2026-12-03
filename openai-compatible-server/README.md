@@ -37,5 +37,7 @@ runs them on any GPU; `--host 0.0.0.0 --api-key KEY` serves other machines.
 Besides the OpenAI endpoints, the server does reranking, classification, named entities,
 translation, summaries, and live speech to text over a WebSocket.
 
+**Models:** [Qwen2.5 1.5B Instruct](https://huggingface.co/kjarni-ai/Qwen2.5-1.5B-Instruct), [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) and [whisper-small](https://huggingface.co/openai/whisper-small); every model Kjarni runs is listed on [kjarni.ai/docs/models](https://kjarni.ai/docs/models/)
+
 **Docs:** [The REST API](https://kjarni.ai/docs/server/), every endpoint with a request
 and its response.

@@ -31,5 +31,7 @@ WAV, MP3, FLAC, Ogg Vorbis, M4A, MP4 and AAC are read directly. The language is 
 language Whisper knows. `device="gpu"` runs on any GPU through Vulkan, Metal or DirectX 12.
 whisper-small is about 1.5 GB and downloads on first use.
 
+**Model:** [whisper-small](https://huggingface.co/openai/whisper-small), or [Qwen3-ASR 0.6B for Kjarni](https://huggingface.co/kjarni-ai/Qwen3-ASR-0.6B) for 30 languages
+
 **Write-up:** [Speech to Text in Python without PyTorch](https://kjarni.ai/blog/speech-to-text-python/).
 For 30 languages detected for you, see [Qwen3-ASR in Python](https://kjarni.ai/blog/qwen3-asr-python-cpu/).

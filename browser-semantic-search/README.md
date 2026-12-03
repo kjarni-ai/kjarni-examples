@@ -25,3 +25,5 @@ of `all-MiniLM-L6-v2`, which the browser caches. The int8 weights move the score
 A file opened straight from disk (`file://`) cannot load the wasm module, hence the local
 server. For a bundler project, `npm i kjarni-wasm` and see the
 [package guide](https://github.com/kjarni-ai/kjarni/tree/main/crates/kjarni-wasm/ts).
+
+**Model:** [all-MiniLM-L6-v2, int8 for the browser](https://huggingface.co/olafuraron/all-MiniLM-L6-v2-q8)

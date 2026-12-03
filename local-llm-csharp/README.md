@@ -22,6 +22,8 @@ Replies stream token by token, and the conversation keeps its history. The first
 downloads the model, about 6 GB. `qwen2.5-1.5b-instruct` or any other chat model in
 `kjarni model list` works the same way.
 
+**Model:** [Llama 3.2 3B Instruct for Kjarni](https://huggingface.co/kjarni-ai/Llama-3.2-3B-Instruct)
+
 **Write-up:** [Local LLM Chat in C#](https://kjarni.ai/blog/localchat/). For
 Microsoft.Extensions.AI, see [a local IChatClient](https://kjarni.ai/blog/ichatclient/).
 

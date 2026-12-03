@@ -34,4 +34,6 @@ with `.text` and `.start` in seconds, and `finish()` returns the last ones.
 
 The command line does the same with no Python at all: `kjarni listen`.
 
+**Model:** [Kyutai STT 1B (English and French) for Kjarni](https://huggingface.co/kjarni-ai/stt-1b-en_fr)
+
 **Write-up:** [Kyutai Speech to Text without PyTorch or CUDA](https://kjarni.ai/blog/kyutai-stt-without-pytorch/)

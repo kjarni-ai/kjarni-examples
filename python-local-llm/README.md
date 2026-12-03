@@ -32,4 +32,6 @@ python chat.py llama3.2-3b-instruct     # Meta's Llama 3.2, about 6 GB
 a fraction of the memory and several times faster on a CPU. `chat.send(text)` returns a
 whole reply without keeping history.
 
+**Model:** [Qwen2.5 1.5B Instruct for Kjarni](https://huggingface.co/kjarni-ai/Qwen2.5-1.5B-Instruct)
+
 **More:** [Structured output from a local LLM with Pydantic](https://kjarni.ai/blog/structured-output-local-llm-pydantic/)

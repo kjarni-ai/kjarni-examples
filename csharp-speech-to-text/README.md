@@ -26,6 +26,8 @@ example's, word for word: both call the same native library.
 English, and `device: "gpu"` runs on any GPU. `transcriber.Live(rate)` transcribes a
 microphone as you speak, with the `kyutai-stt-1b-en-fr` model.
 
+**Model:** [whisper-small](https://huggingface.co/openai/whisper-small)
+
 **Write-up:** [Speech to Text in C#](https://kjarni.ai/blog/speech-to-text-csharp/)
 
 Requires the [.NET 8 SDK](https://dotnet.microsoft.com/download).

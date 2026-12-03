@@ -38,6 +38,8 @@ but reasons weakly: asked whether you can work from Spain for two months, it can
 yes and quote the four-week limit in the same sentence. For questions like that, change
 the model name in `ask.py` to a larger one; `kjarni model list` shows them.
 
+**Models:** [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) for search and [Qwen2.5 1.5B Instruct for Kjarni](https://huggingface.co/kjarni-ai/Qwen2.5-1.5B-Instruct) for answers
+
 **Write-ups:** [RAG in C#](https://kjarni.ai/blog/ragincsharp/) walks through the same
 pipeline, and [a local MCP server](https://kjarni.ai/blog/local-mcp-server-search-files/)
 lets Claude or another assistant search your files the same way.

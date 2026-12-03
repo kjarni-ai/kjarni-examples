@@ -35,7 +35,18 @@ use and are cached.
 Every example except the Qt app and the browser page is built and run in CI against the
 published packages; the live transcription example runs there on a file, with `--file`.
 
-More at [kjarni.ai](https://kjarni.ai), with a [blog](https://kjarni.ai/blog/) that walks
-through each of these in detail.
+## Links
+
+- [kjarni.ai](https://kjarni.ai): install, [documentation](https://kjarni.ai/docs/) and the
+  [list of supported models](https://kjarni.ai/docs/models/)
+- [The Kjarni blog](https://kjarni.ai/blog/): each example walked through in detail, such as
+  [speech to text in Python](https://kjarni.ai/blog/speech-to-text-python/),
+  [Kyutai live transcription](https://kjarni.ai/blog/kyutai-stt-without-pytorch/),
+  [semantic search in Python](https://kjarni.ai/blog/semanticsearchpython/),
+  [RAG in C#](https://kjarni.ai/blog/ragincsharp/) and
+  [a local MCP server for your files](https://kjarni.ai/blog/local-mcp-server-search-files/)
+- [Models on Hugging Face](https://huggingface.co/kjarni-ai): model cards with a usage
+  example in every language
+- [The Kjarni engine on GitHub](https://github.com/kjarni-ai/kjarni)
 
 MIT licensed.

@@ -23,6 +23,8 @@ query: "I need to change my login credentials"
 The model is `all-MiniLM-L6-v2` (`minilm-l6-v2`, 88 MB), downloaded on first use, and its
 vectors match sentence-transformers in Python.
 
+**Model:** [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
+
 **Write-up:** [Semantic Search in C#](https://kjarni.ai/blog/semanticsearch/).
 For files on disk with keyword, semantic and hybrid search, see
 [Document Search in C#](https://kjarni.ai/blog/documentsearchengine/).
