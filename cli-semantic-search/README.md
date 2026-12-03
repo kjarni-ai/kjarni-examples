@@ -29,4 +29,6 @@ kjarni search notes.idx "how do refunds work?"
 
 On Windows: `irm https://kjarni.ai/install.ps1 | iex`.
 
+**Model:** [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
+
 **Write-up:** [The Kjarni CLI](https://kjarni.ai/blog/cli/)

@@ -24,6 +24,8 @@ query: "I need to change my login credentials"
 The model is `all-MiniLM-L6-v2` (`minilm-l6-v2`, 88 MB), downloaded on first use, and its
 vectors match sentence-transformers to four decimal places.
 
+**Model:** [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
+
 **Write-up:** [Semantic Search in Python without PyTorch](https://kjarni.ai/blog/semanticsearchpython/)
 
 Python 3.8 or newer on Linux x64 and arm64, macOS on Apple Silicon, and Windows x64.

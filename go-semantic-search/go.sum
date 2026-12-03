@@ -1,4 +1,4 @@
-github.com/ebitengine/purego v0.8.2 h1:jPPGWs2sZ1UgOSgD2bClL0MJIqu58nOmIcBuXr62z1I=
-github.com/ebitengine/purego v0.8.2/go.mod h1:iIjxzd6CiRiOG0UyXP+V1+jWqUXVjPKLAI0mRfJZTmQ=
-github.com/kjarni-ai/kjarni-go v0.8.2 h1:vrZn03rmeSVSxWFYcFfNNfJbHLS+sdRZttNDMqoNLOo=
-github.com/kjarni-ai/kjarni-go v0.8.2/go.mod h1:7ztIYQEVru6fsUbpE4UcqivjMNet31cc1lhjIa6i6UU=
+github.com/ebitengine/purego v0.11.3 h1:OB+JLpdm7ioymhyA+6s5kbb/uOuYycAgL8NNTFc5MLg=
+github.com/ebitengine/purego v0.11.3/go.mod h1:DCHPP08djqhNSoTfImcnHYQRZmd0qhakvrozqaEYhGQ=
+github.com/kjarni-ai/kjarni-go v0.8.6 h1:zX1IBSPUzGihIVY8+2z0zTReaG+L2KV5/r8FBN220tU=
+github.com/kjarni-ai/kjarni-go v0.8.6/go.mod h1:YUj6f+qHrud33GgApbX9aaZQf0iqiAR1Jxhy7tHHqr8=

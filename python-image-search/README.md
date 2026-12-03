@@ -26,6 +26,8 @@ so later searches start at once.
 Scores are cosine similarities and are small even for good matches (0.2 to 0.35); only the
 order matters. JPEG and PNG are indexed; HEIC, WebP and RAW are skipped.
 
+**Model:** [CLIP ViT-B/32, LAION-2B](https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K)
+
 **Write-up, with accuracy measured on 1,000 COCO photos:**
 [Image Search with CLIP](https://kjarni.ai/blog/imagesearch/) (the code there is C#; the
 model and the results are the same).

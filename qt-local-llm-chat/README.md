@@ -17,5 +17,7 @@ cmake --build build && ./build/kjarni_qt_chat
 Needs Qt 6.5 or later with Qt Quick; tested with 6.8.3. Point `CMAKE_PREFIX_PATH` at your
 Qt installation.
 
+**Model:** [Llama 3.2 1B Instruct for Kjarni](https://huggingface.co/kjarni-ai/Llama-3.2-1B-Instruct)
+
 **Write-up, with timings and memory use:**
 [Local LLM in Qt](https://kjarni.ai/blog/qtchat/)

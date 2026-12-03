@@ -22,4 +22,6 @@ query: "I need to change my login credentials"
 C++11. Archives for macOS, Linux arm64 and Windows are on the
 [releases page](https://github.com/kjarni-ai/kjarni/releases).
 
+**Model:** [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
+
 **Write-up:** [Local Semantic Search in C++](https://kjarni.ai/blog/cppinference/)

@@ -26,6 +26,8 @@ Emotion (distilroberta-emotion):
 Other models work the same way: `bert-sentiment-multilingual` (1 to 5 stars, six
 languages), `toxic-bert` (toxicity), `roberta-emotions` (28 emotions).
 
+**Models:** [twitter-roberta-base-sentiment-latest](https://huggingface.co/kjarni-ai/twitter-roberta-base-sentiment-latest) and [emotion-english-distilroberta-base](https://huggingface.co/olafuraron/emotion-english-distilroberta-base-safetensors)
+
 **Write-up:** [Sentiment Analysis in C#](https://kjarni.ai/blog/sentimentanalysis/)
 
 Requires the [.NET 8 SDK](https://dotnet.microsoft.com/download).

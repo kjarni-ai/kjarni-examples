@@ -12,15 +12,17 @@ dotnet run
 Chat with a local Llama 3.2 3B. An empty line quits.
 
 > What is the capital of Iceland?
-The capital of Iceland is Reykjavik.
+Reykjavik is the capital of Iceland.
 
 > My name is Olafur. What is my name?
 Your name is Olafur.
 ```
 
 Replies stream token by token, and the conversation keeps its history. The first run
-downloads the model, about 2 GB. Llama is gated on Hugging Face, so set `HF_TOKEN` after
-accepting its licence, or switch to `qwen2.5-1.5b-instruct`, which needs no token.
+downloads the model, about 6 GB. `qwen2.5-1.5b-instruct` or any other chat model in
+`kjarni model list` works the same way.
+
+**Model:** [Llama 3.2 3B Instruct for Kjarni](https://huggingface.co/kjarni-ai/Llama-3.2-3B-Instruct)
 
 **Write-up:** [Local LLM Chat in C#](https://kjarni.ai/blog/localchat/). For
 Microsoft.Extensions.AI, see [a local IChatClient](https://kjarni.ai/blog/ichatclient/).

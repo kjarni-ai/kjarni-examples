@@ -8,3 +8,9 @@ cpp-semantic-search/libkjarni_ffi.so
 cpp-semantic-search/search
 target/
 out.txt
+
+# Audio and outputs the examples download or write
+*.wav
+*.mp3
+*.srt
+*.kjidx/
