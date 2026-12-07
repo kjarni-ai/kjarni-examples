@@ -22,6 +22,7 @@ runs on your machine and works offline once a model has downloaded.
 | [csharp-speech-to-text](csharp-speech-to-text/) | Transcribe a recording and write subtitles with Whisper | C# |
 | [cpp-semantic-search](cpp-semantic-search/) | Semantic search without libtorch or ONNX Runtime | C++ |
 | [qt-local-llm-chat](qt-local-llm-chat/) | An offline LLM chat app in Qt 6 / QML | C++ / Qt |
+| [qt-record-transcribe](qt-record-transcribe/) | Record audio in Qt 6 and transcribe it offline, or live | C++ / Qt |
 | [go-semantic-search](go-semantic-search/) | Match text by meaning, no cgo | Go |
 | [rust-semantic-search](rust-semantic-search/) | Match text by meaning | Rust |
 | [browser-semantic-search](browser-semantic-search/) | Match text by meaning in a web page, via WebAssembly | JavaScript |
@@ -32,7 +33,7 @@ semantic search examples use the same five sentences and the same model, so thei
 can be compared: every native binding prints identical numbers. Models download on first
 use and are cached.
 
-Every example except the Qt app and the browser page is built and run in CI against the
+Every example except the Qt apps and the browser page is built and run in CI against the
 published packages; the live transcription example runs there on a file, with `--file`.
 
 ## Links
