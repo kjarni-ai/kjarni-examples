@@ -2,8 +2,8 @@
 
 Runnable examples for [Kjarni](https://github.com/kjarni-ai/kjarni), a native engine
 that runs transformer models inside your own process: embeddings, search, classification,
-image search, speech to text and local LLM chat, from C#, C++, Python, Go, Rust and the
-browser. Everything
+image search, speech to text, text to speech and local LLM chat, from C#, C++, Python,
+Go, Rust and the browser. Everything
 runs on your machine and works offline once a model has downloaded.
 
 | Example | What it does | Language |
@@ -25,6 +25,7 @@ runs on your machine and works offline once a model has downloaded.
 | [qt-record-transcribe](qt-record-transcribe/) | Record audio in Qt 6 and transcribe it offline, or live | C++ / Qt |
 | [go-semantic-search](go-semantic-search/) | Match text by meaning, no cgo | Go |
 | [rust-semantic-search](rust-semantic-search/) | Match text by meaning | Rust |
+| [rust-text-to-speech](rust-text-to-speech/) | Speak English text with Kokoro, no Python or espeak | Rust |
 | [browser-semantic-search](browser-semantic-search/) | Match text by meaning in a web page, via WebAssembly | JavaScript |
 | [cli-semantic-search](cli-semantic-search/) | Match text by meaning from a shell script | CLI |
 
@@ -34,7 +35,8 @@ can be compared: every native binding prints identical numbers. Models download 
 use and are cached.
 
 Every example except the Qt apps and the browser page is built and run in CI against the
-published packages; the live transcription example runs there on a file, with `--file`.
+published packages; the live transcription example runs there on a file, with `--file`,
+and the text to speech example against Kjarni's main branch until Kokoro is released.
 
 ## Links
 

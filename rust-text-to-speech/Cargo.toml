@@ -1,0 +1,13 @@
+[package]
+name = "rust-text-to-speech"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# Kokoro is in Kjarni's main branch and not yet in a release on crates.io.
+[dependencies]
+kjarni-models = { git = "https://github.com/kjarni-ai/kjarni", rev = "3731f222ef6444fdba7593bfc02d322977463cd4" }
+kjarni-transformers = { git = "https://github.com/kjarni-ai/kjarni", rev = "3731f222ef6444fdba7593bfc02d322977463cd4" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+anyhow = "1"
+hound = "3.5"

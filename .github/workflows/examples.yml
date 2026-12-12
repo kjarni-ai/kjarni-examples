@@ -139,6 +139,14 @@ jobs:
         run: |
           cargo run --release | tee out.txt
           sed -n 2p out.txt | grep -q 'reset my password'
+      - name: Text to speech, heard back by Whisper
+        working-directory: rust-text-to-speech
+        run: |
+          cargo run --release | tee out.txt
+          curl -fsSL https://kjarni.ai/install.sh | sh
+          export PATH="$HOME/.local/bin:$PATH"
+          kjarni transcribe -q speech.wav | tee heard.txt
+          grep -qi 'transformer models' heard.txt
 
   cli:
     runs-on: ubuntu-latest
