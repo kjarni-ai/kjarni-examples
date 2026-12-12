@@ -26,8 +26,7 @@ Kokoro (`kokoro-82m`, 355 MB) and byt5-g2p (1.2 GB) download on first use. The f
 build compiles the engine and takes a few minutes. Kokoro runs on the CPU: on an Intel
 Core i7-13700 it speaks the 9 seconds above in about 3.
 
-Kokoro is in Kjarni's main branch and not yet in a release, so `Cargo.toml` takes the
-crates from GitHub. The command line, Python, C#, C++ and Go come with
+Kokoro needs Kjarni 0.9.1 or later. The command line, Python, C#, C++ and Go come with
 [kjarni-ai/kjarni#397](https://github.com/kjarni-ai/kjarni/issues/397).
 
 **Model:** [Kokoro-82M for Kjarni](https://huggingface.co/kjarni-ai/Kokoro-82M)

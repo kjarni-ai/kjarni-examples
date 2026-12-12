@@ -35,8 +35,7 @@ can be compared: every native binding prints identical numbers. Models download 
 use and are cached.
 
 Every example except the Qt apps and the browser page is built and run in CI against the
-published packages; the live transcription example runs there on a file, with `--file`,
-and the text to speech example against Kjarni's main branch until Kokoro is released.
+published packages; the live transcription example runs there on a file, with `--file`.
 
 ## Links
 

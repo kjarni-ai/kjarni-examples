@@ -1905,8 +1905,9 @@ checksum = "e2db585e1d738fc771bf08a151420d3ed193d9d895a36df7f6f8a9456b911ddc"
 
 [[package]]
 name = "kjarni-models"
-version = "0.9.0"
-source = "git+https://github.com/kjarni-ai/kjarni?rev=3731f222ef6444fdba7593bfc02d322977463cd4#3731f222ef6444fdba7593bfc02d322977463cd4"
+version = "0.9.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "10c3fb3ba06af0d310ddcb26f1bc60e0a02de0a481756128d25c203fd736cc6b"
 dependencies = [
  "anyhow",
  "async-stream",
@@ -1939,8 +1940,9 @@ dependencies = [
 
 [[package]]
 name = "kjarni-rag"
-version = "0.9.0"
-source = "git+https://github.com/kjarni-ai/kjarni?rev=3731f222ef6444fdba7593bfc02d322977463cd4#3731f222ef6444fdba7593bfc02d322977463cd4"
+version = "0.9.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9fd209f1fbd3955686129d1f650f10bf6e88c0d8874676ff5defecbecbdb95c2"
 dependencies = [
  "anyhow",
  "bincode",
@@ -1963,8 +1965,9 @@ dependencies = [
 
 [[package]]
 name = "kjarni-search"
-version = "0.9.0"
-source = "git+https://github.com/kjarni-ai/kjarni?rev=3731f222ef6444fdba7593bfc02d322977463cd4#3731f222ef6444fdba7593bfc02d322977463cd4"
+version = "0.9.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bbb1c778cdadff32a1b39bdc9d849877e5bd9532e7e499cae3bbb62cce1c3b5a"
 dependencies = [
  "anyhow",
  "bincode",
@@ -1980,8 +1983,9 @@ dependencies = [
 
 [[package]]
 name = "kjarni-transformers"
-version = "0.9.0"
-source = "git+https://github.com/kjarni-ai/kjarni?rev=3731f222ef6444fdba7593bfc02d322977463cd4#3731f222ef6444fdba7593bfc02d322977463cd4"
+version = "0.9.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2da747fe845fcdbe5e0093846eba73802dc89cfd9d2b7adfb692df18dca399ad"
 dependencies = [
  "anyhow",
  "async-stream",
